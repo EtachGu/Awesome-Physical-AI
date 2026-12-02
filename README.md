@@ -474,6 +474,7 @@ If you find this repository useful, please consider citing and giving this list 
 
 ## Related Works
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics and embodied AI resource guide covering hardware, software, models, datasets, and benchmarks.
 - [Awesome World Models](https://github.com/knightnemo/Awesome-World-Models)
 - [Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics)
 - [Awesome-Robotics-Foundation-Models](https://github.com/robotics-survey/Awesome-Robotics-Foundation-Models)
